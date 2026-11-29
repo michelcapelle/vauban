@@ -1,2 +1,0 @@
-# vauban
-Decyphering historical texts
